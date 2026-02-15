@@ -28,3 +28,7 @@
   497  git log
   498  git log --oneline
   499  git diff
+git diff
+git restore
+git rm
+git branch
