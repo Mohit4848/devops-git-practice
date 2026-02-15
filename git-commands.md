@@ -1,0 +1,24 @@
+468  git
+  469  git --version
+  470  sudo apt-get update
+  471  sudo apt-get update git
+  472  sudo apt-get install git
+  473  git --version
+  474  cat function.sh
+  475  Scat disk_check.sh
+  476  cat disk_check.sh
+  477  cat strict_demo.sh
+  478  cat local_demo.sh
+  479  cat system_info.sh
+  480  git --version
+  481  git config --global user.name "Mohit Chander"
+  482  git config --global user.email "your-email@example.com"
+  483  git config --global user.email "mohitchander888@gmail.com"
+  484  git config --list
+  485  mkdir devops-git-practice
+  486  cd devops-git-practice
+  487  git init
+  488  ls
+  489  git status
+  490  ls -la
+  491  touch git-commands.md
