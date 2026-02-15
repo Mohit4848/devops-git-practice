@@ -22,3 +22,9 @@
   489  git status
   490  ls -la
   491  touch git-commands.md
+  494  git add git-commands.md
+  495  git status
+  496  git commit -m "Add git commands reference"
+  497  git log
+  498  git log --oneline
+  499  git diff
