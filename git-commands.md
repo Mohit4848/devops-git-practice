@@ -32,3 +32,4 @@ git diff
 git restore
 git rm
 git branch
+Feature 1 added
