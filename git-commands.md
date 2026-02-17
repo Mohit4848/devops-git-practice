@@ -32,3 +32,23 @@ git diff
 git restore
 git rm
 git branch
+
+git merge <branch>
+git merge --no-ff <branch>
+git merge --squash <branch>
+
+## Rebase
+
+git rebase main
+git rebase -i HEAD~3
+
+## Stash
+
+git stash
+git stash list
+git stash apply
+git stash pop
+
+## Cherry Pick
+
+git cherry-pick <hash>
