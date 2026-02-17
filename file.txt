@@ -1,0 +1,7 @@
+#!/bin/bash
+
+echo "Hi"
+
+echo "mistakes happen"
+
+echo "Not my mistake"
