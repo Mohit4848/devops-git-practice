@@ -1,0 +1,7 @@
+#!/bin/bash
+
+echo "I am hot"
+
+echo "you are not hot"
+
+echo ""You are cold"
