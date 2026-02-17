@@ -5,3 +5,5 @@ echo "This is for assignment"
 echo "@nd echo echo"
 
 echo "3rd echo echo"
+
+echo "1st commit via main"
