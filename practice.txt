@@ -2,6 +2,7 @@
 
 echo "commit 1"
 <<<<<<< HEAD
+<<<<<<< HEAD
 
 echo "commit 2"
 
