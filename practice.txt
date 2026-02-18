@@ -1,6 +1,7 @@
 #!/bin/bash
 
 echo "commit 1"
+<<<<<<< HEAD
 
 echo "commit 2"
 
