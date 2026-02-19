@@ -52,3 +52,17 @@ git stash pop
 ## Cherry Pick
 
 git cherry-pick <hash>
+
+## Reset
+
+git reset --soft HEAD~1
+git reset --mixed HEAD~1
+git reset --hard HEAD~1
+
+## Revert
+
+git revert <commit>
+
+## Reflog (Recovery)
+
+git reflog

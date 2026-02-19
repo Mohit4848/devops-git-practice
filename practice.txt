@@ -3,6 +3,9 @@
 echo "commit 1"
 <<<<<<< HEAD
 <<<<<<< HEAD
+<<<<<<< HEAD
+=======
+>>>>>>> parent of ed7b029 (commit Y)
 
 echo "commit 2"
 
