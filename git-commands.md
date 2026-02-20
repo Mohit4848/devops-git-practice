@@ -66,3 +66,18 @@ git revert <commit>
 ## Reflog (Recovery)
 
 git reflog
+
+## GitHub CLI
+
+gh auth login
+gh auth status
+gh repo create
+gh repo list
+gh repo view --web
+gh issue create
+gh issue list
+gh pr create
+gh pr list
+gh pr merge
+gh run list
+gh api
